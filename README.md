@@ -639,3 +639,23 @@ It's just one click, but it means the world to me.
 ### Not in your Budget?
 
 If you are a student or a person just starting your business, and the Pro Version is not in your budget, you can let us know via [WhatsApp](https://api.whatsapp.com/send?phone=918178804274&text=Kindly%20provide%20me%20the%20Pro%20Version%20of%20the%20Google%20Maps%20Extractor,%20as%20it%20is%20not%20in%20my%20budget.) or [Email](mailto:happy.to.help@omkar.cloud?subject=Request%20for%20Pro%20Version%20of%20Google%20Maps%20Extractor&body=Kindly%20provide%20me%20the%20Pro%20Version%20of%20the%20Google%20Maps%20Extractor%2C%20as%20it%20is%20not%20in%20my%20budget.) and we will provide you with the Pro Version. Don't hesitate—it will take 5 minutes to WhatsApp/Email, and it will make us happy 😊 to help you.
+
+## 📊 Executive Snapshot Generator
+
+This repository includes a Python script to generate a concise, high-value "Executive Snapshot" for a client based on their recent data. This is ideal for account managers who need to provide quick, scannable updates to clients.
+
+### How to Use
+
+1.  **Update the data:** Open the `client_data.json` file and replace the placeholder data with your client's information. The JSON object should contain the following keys:
+    *   `client_name`: The name of the client.
+    *   `recent_updates`: A list of activities or logs from the last 7 days.
+    *   `key_metrics`: Current project data (e.g., budget spent, completion %, or leads generated).
+    *   `next_steps`: Upcoming tasks or milestones.
+
+2.  **Run the script:** Execute the `main.py` script from your terminal:
+
+    ```bash
+    python main.py
+    ```
+
+3.  **Get the output:** The script will print the formatted Executive Snapshot in Markdown to the console. You can then copy and paste this into your client communications.
